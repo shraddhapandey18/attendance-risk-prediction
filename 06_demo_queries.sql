@@ -2,7 +2,7 @@
 -- AI-Based Student Attendance Risk Prediction System
 -- DBMS Lab (PCCCS591)
 -- Author : Shraddha Pandey
--- File   : 06_demo_queries.sql  (queries to show in the viva)
+-- File   : 06_demo_queries.sql  (demo queries)
 -- ============================================================
 
 -- 1. Highest-risk students first
