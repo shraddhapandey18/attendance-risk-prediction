@@ -81,11 +81,6 @@ against about 85% for the simple rule "attendance already below 75% at mid-term"
 it also catches students who are still above 75% but are slipping: for the 90 ongoing student-course pairs it
 flags 50 as HIGH or MEDIUM risk, and 11 of those are early warnings (still at or above 75% today).
 
-## Project report and viva guide
-
-`reports/` holds the full project report and the viva question guide as PDFs.
-`python build.py` inside that folder rebuilds both from the project files and the sample data.
-
 ## Live demo website
 
 https://attendance-risk-prediction.vercel.app
