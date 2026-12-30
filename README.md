@@ -7,7 +7,7 @@ Predicts, at mid-term, which students are likely to finish a course **below 75% 
 department can act early. Oracle SQL/PL-SQL stores the data and builds the reports; a logistic
 regression model (Python) supplies the prediction.
 
-## How it works (viva summary)
+## How it works
 
 1. **Attendance is stored** in Oracle (`STUDENT`, `COURSE`, `ATTENDANCE`).
 2. **SQL views compute features** at the mid-term point (class 24 of 40):
